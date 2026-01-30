@@ -1,0 +1,9 @@
+{
+  "short_name": "TravelEase",
+  "name": "TravelEase - Travel Booking Website",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#ffffff"
+}
